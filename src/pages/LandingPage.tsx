@@ -93,7 +93,7 @@ export default function LandingPage() {
             Calculate a semester GPA, set a class target, and keep every degree in one place.
           </p>
           <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Button size="lg" onClick={() => navigate('/auth')}>
+            <Button size="lg" onClick={() => navigate('/auth?tab=signup')}>
               Get started for free
               <ArrowRight />
             </Button>
@@ -118,7 +118,7 @@ export default function LandingPage() {
             gradeScale={GUEST_SCALE}
             classBands={classBands}
             onSave={handleGuestSave}
-            onComplete={() => navigate('/auth')}
+            onComplete={() => navigate('/auth?tab=signup')}
           />
         </div>
 
@@ -151,7 +151,7 @@ export default function LandingPage() {
               Track your GPA and reuse degree presets built by other students.
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-              <Button size="lg" onClick={() => navigate('/auth')}>
+              <Button size="lg" onClick={() => navigate('/auth?tab=signup')}>
                 Create free account
               </Button>
               <Button size="lg" variant="outline" onClick={() => navigate('/presets')}>

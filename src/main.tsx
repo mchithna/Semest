@@ -23,6 +23,7 @@ import PresetsPage from './pages/PresetsPage'
 import NewPresetPage from './pages/NewPresetPage'
 import MyPresetsPage from './pages/MyPresetsPage'
 import PresetDetailPage from './pages/PresetDetailPage'
+import LegalPage from './pages/LegalPage'
 import { AppShell } from './components/layout/AppShell'
 const ExportQA = import.meta.env.DEV ? lazy(() => import('./pages/dev/ExportQA')) : null
 
@@ -41,6 +42,8 @@ createRoot(document.getElementById('root')!).render(
             <Routes>
               <Route path="/" element={<><title>Semest</title><LandingPage /></>} />
               <Route path="/auth" element={<AuthPage />} />
+              <Route path="/terms" element={<LegalPage kind="terms" />} />
+              <Route path="/privacy" element={<LegalPage kind="privacy" />} />
               
               {/* Protected Routes */}
               <Route path="/onboarding" element={<ProtectedRoute allowIncomplete><><title>Set up · Semest</title><OnboardingPage /></></ProtectedRoute>} />

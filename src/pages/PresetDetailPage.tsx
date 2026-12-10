@@ -250,7 +250,7 @@ export default function PresetDetailPage() {
                 Sign in to clone this preset into your account.
               </p>
               <Button
-                onClick={() => navigate('/auth')}
+                onClick={() => navigate('/auth?tab=signup')}
                 className="w-full md:w-auto"
               >
                 Get started for free

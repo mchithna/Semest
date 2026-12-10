@@ -89,7 +89,7 @@ export function Nav() {
       <Button variant="outline" onClick={() => navigate('/auth')}>
         Log in
       </Button>
-      <Button onClick={() => navigate('/auth')}>Get started</Button>
+      <Button onClick={() => navigate('/auth?tab=signup')}>Get started</Button>
     </>
   )
 
